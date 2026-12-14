@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "@babel/parser": "^7.29.19",
+    "esbuild": "^0.25.12",
+    "jsdom": "^26.1.0"
+  },
+  "name": "codeorbit",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node --test test.cjs"
+  }
+}
